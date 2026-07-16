@@ -1,0 +1,123 @@
+html{
+  scroll-behavior: smooth;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+}
+
+.progress {
+  height: 12px;
+  border: none;
+  border-radius: 9999px;
+  overflow: hidden;
+}
+
+/* Chrome, Edge, Safari */
+.progress::-webkit-progress-bar {
+  background: #e5e7eb;
+  border-radius: 9999px;
+}
+
+.progress::-webkit-progress-value {
+  background: #E34F26; /* Green */
+  border-radius: 9999px;
+}
+
+.progres {
+  height: 12px;
+  border: none;
+  border-radius: 9999px;
+  overflow: hidden;
+}
+
+/* Chrome, Edge, Safari */
+.progres::-webkit-progress-bar {
+  background: #e5e7eb;
+  border-radius: 9999px;
+}
+
+.progres::-webkit-progress-value {
+  background: #1572B6; /* Green */
+  border-radius: 9999px;
+}
+
+.pro {
+  height: 12px;
+  border: none;
+  border-radius: 9999px;
+  overflow: hidden;
+}
+
+/* Chrome, Edge, Safari */
+.pro::-webkit-progress-bar {
+  background: #e5e7eb;
+  border-radius: 9999px;
+}
+
+.pro::-webkit-progress-value {
+  background: #06B6D4; /* Green */
+  border-radius: 9999px;
+}
+
+.prog {
+  height: 12px;
+  border: none;
+  border-radius: 9999px;
+  overflow: hidden;
+}
+
+/* Chrome, Edge, Safari */
+.prog::-webkit-progress-bar {
+  background: #e5e7eb;
+  border-radius: 9999px;
+}
+
+.prog::-webkit-progress-value {
+  background: #7952B3; /* Green */
+  border-radius: 9999px;
+}
+
+.javascript {
+  height: 12px;
+  border: none;
+  border-radius: 9999px;
+  overflow: hidden;
+}
+
+/* Chrome, Edge, Safari */
+.javascript::-webkit-progress-bar {
+  background: #e5e7eb;
+  border-radius: 9999px;
+}
+
+.javascript::-webkit-progress-value {
+  background: #F7DF1E; /* Green */
+  border-radius: 9999px;
+}
+
+.react {
+  height: 12px;
+  border: none;
+  border-radius: 9999px;
+  overflow: hidden;
+}
+
+/* Chrome, Edge, Safari */
+.react::-webkit-progress-bar {
+  background: #e5e7eb;
+  border-radius: 9999px;
+}
+
+.react::-webkit-progress-value {
+  background: #61DAFB; /* Green */
+  border-radius: 9999px;
+}
+
+
+
+
+
+
+/* Firefox */
