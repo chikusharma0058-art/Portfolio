@@ -1,4 +1,4 @@
-import image from "./mohit.jpg";
+import image from "./assets/mohit.jpg";
 
 function About() {
   return (

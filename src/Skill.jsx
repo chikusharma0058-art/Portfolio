@@ -1,4 +1,4 @@
-import skillsImg from './skills.png'
+import skillsImg from './assets/skills.png'
 import "./App.css";
 
 function Skill() {

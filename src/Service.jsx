@@ -1,7 +1,7 @@
 import { FaCode } from "react-icons/fa";
 import { MdOutlineDevices } from "react-icons/md";
 import { FiLink, FiZap } from "react-icons/fi";
-import serviceImage from './service.png'
+import serviceImage from './assets/service.png'
 
 
 function Service() {

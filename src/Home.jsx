@@ -1,4 +1,4 @@
-import image from './mohit.jpg'
+import image from './assets/mohit.jpg'
 import { TypeAnimation } from "react-type-animation";
 
 export default function Home() {

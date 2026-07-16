@@ -1,4 +1,4 @@
-import gallery from './gallery1.png'
+import gallery from './assets/gallery1.png'
 import movie from './assets/movie.png'
 import myPortfolio from './assets/myPortfolio.png'
 import todo from './assets/todo.png'

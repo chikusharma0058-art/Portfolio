@@ -1,4 +1,4 @@
-import education from './education.png'
+import education from './assets/education.png'
 
 function Quality() {
   return (
