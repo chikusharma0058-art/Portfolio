@@ -7,7 +7,7 @@ function Skill() {
 <div
   className="md:h-65 h-30 bg-center bg-no-repeat bg-contain text-center relative mt-11 "
   style={{ backgroundImage: `url(${skillsImg})` }}
-><h1 className='absolute top-[40%] left-[35%]  md:top-28 tracking-widest  md:left-[43%]  shadow font-serif text-green-500 text-[20px] sm:text-2xl md:text-4xl 2xl:text-5xl font-bold'>MY SKILLS</h1> 
+><h1 className='absolute top-[40%] left-[35%]  md:top-28 tracking-widest  md:left-[43%]  shadow font-serif text-green-500 text-[20px] sm:text-2xl md:text-4xl 2xl:text-5xl font-bold animate-bounce'>MY SKILLS</h1> 
 </div>
 
 <div className="lg:flex md:mx-35 md:gap-16 mx-5 ">

@@ -11,7 +11,7 @@ function Service() {
         className="md:h-65 h-30 bg-center  bg-repeat bg-contain md:bg-cover  relative"
         style={{ backgroundImage: `url(${serviceImage})` }}
       >
-        <h1 className="absolute top-[40%] left-[24%] sm:left-[36%]  md:top-28 tracking-widest  lg:left-[43%] shadow font-serif text-green-500 text-[23px] sm:text-2xl md:text-4xl 2xl:text-5xl font-bold">
+        <h1 className="animate-bounce absolute top-[40%] left-[24%] sm:left-[36%]  md:top-28 tracking-widest  lg:left-[43%] shadow font-serif text-green-500 text-[23px] sm:text-2xl md:text-4xl 2xl:text-5xl font-bold">
           MY SERVICES
         </h1>
       </div>

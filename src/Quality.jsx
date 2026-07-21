@@ -7,7 +7,7 @@ function Quality() {
  <div
    className=" md:h-40 h-25 bg-center bg-no-repeat bg-contain text-center relative mt-5 "
    style={{ backgroundImage: `url(${education})` }}>
-   <h1 className="md:top-12 top-6 left-[16%] md:left-[16%] lg:left-[33%] absolute text-center md:text-4xl font-semibold md:font-bold text-green-500 mt-5 font-serif   animate-pulse" style={{backgroundImage:`url(${education})`}}>EDUCATION & EXPERIENCE</h1>
+   <h1 className="md:top-12 top-6 left-[16%] md:left-[16%] lg:left-[33%] absolute text-center md:text-4xl font-semibold md:font-bold text-green-500 mt-5 font-serif   animate-bounce" style={{backgroundImage:`url(${education})`}}>EDUCATION & EXPERIENCE</h1>
    </div>
     <p className='grid md:grid-cols-2 font-bold text-2xl md:text-3xl 2xl:text-4xl mt-9 text-gray-600'><h1 className='ml-5'>My Education</h1>
 <h1 className='hidden md:block'>My Internship Experience</h1></p>

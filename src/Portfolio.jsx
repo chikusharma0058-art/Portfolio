@@ -10,7 +10,7 @@ function Portfolio() {
    <div
      className="md:h-60 h-30 bg-center bg-no-repeat bg-contain text-center relative mt-5 "
      style={{ backgroundImage: `url(${gallery})` }}
-   ><h1 className='absolute top-[40%] left-[35%]  md:top-28 tracking-widest  md:left-[38%]  shadow font-serif text-green-500 text-[20px] sm:text-2xl md:text-4xl 2xl:text-5xl font-bold'>MY PORTFOLIO</h1> 
+   ><h1 className='animate-bounce absolute top-[40%] left-[35%]  md:top-28 tracking-widest  md:left-[38%]  shadow font-serif text-green-500 text-[20px] sm:text-2xl md:text-4xl 2xl:text-5xl font-bold'>MY PORTFOLIO</h1> 
    </div>
 <aside className='text-center mt-[-5px]'>   <q>creating Tomorrow Dreams, Today. Explore My Portfolio of Innovative Projects!</q></aside>
 
