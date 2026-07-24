@@ -31,6 +31,10 @@ md:mt-5 md:p-14  p-5'>
     >
 
     </TypeAnimation>
+    <br />
+    <a href="tel:+917073830058">
+      <button className='bg-transparent hover:bg-blue-600 border-1 border-gray-500  px-7 mt-3 py-1 rounded-[50px]'>Contact Me</button>
+    </a>
     </div>  
 </div>
 
