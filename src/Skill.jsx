@@ -19,7 +19,7 @@ function Skill() {
   </div>
 
   <progress
-    className="progress w-full h-4 ml-3"
+    className="progress w-full h-4 ml-2"
     max={100}
     value={95}
   ></progress>
@@ -32,7 +32,7 @@ function Skill() {
   </div>
 
   <progress
-    className="progres w-full h-4 ml-3"
+    className="progres w-full h-4 ml-2"
     max={100}
     value={90}
   ></progress>
@@ -45,7 +45,7 @@ function Skill() {
   </div>
 
   <progress
-    className="pro w-full h-4 ml-3"
+    className="pro w-full h-4 ml-2"
     max={100}
     value={90}
   ></progress>
@@ -58,7 +58,7 @@ function Skill() {
   </div>
 
   <progress
-    className="prog w-full h-4 ml-3"
+    className="prog w-full h-4 ml-2"
     max={100}
     value={87}
   ></progress>
@@ -73,7 +73,7 @@ function Skill() {
   </div>
 
   <progress
-    className="javascript w-full h-4 ml-3"
+    className="javascript w-full h-4 ml-2"
     max={100}
     value={78}
   ></progress>
@@ -86,7 +86,7 @@ function Skill() {
   </div>
 
   <progress
-    className="react w-full h-4 ml-3"
+    className="react w-full h-4 ml-2"
     max={100}
     value={72}
   ></progress>

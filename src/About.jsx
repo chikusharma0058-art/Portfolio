@@ -4,7 +4,7 @@ function About() {
   return (
     <>
   <h1 className="text-center text-2xl md:text-4xl 2xl:text-6xl font-bold text-green-500 mt-5 font-serif   animate-bounce">About Me</h1>
-    <div className="flex items-center flex-col lg:flex-row rounded-2xl shadow-lg hover:scale-[1.02] transition-all duration-500">
+    <div className="flex items-center flex-col lg:flex-row rounded-2xl shadow-lg hover:shadow-xl transition-all duration-500">
 
       {/* Image */}
       <div className="w-full md:w-1/2  p-6 2xl:p-0">
