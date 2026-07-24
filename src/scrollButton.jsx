@@ -31,11 +31,11 @@ const scrollDown = () => {
 }
 
   return (
-    <div className="fixed bottom-6 right-6 flex flex-col gap-3 z-50">
+    <div className="fixed bottom-6 right-1 md:right-3 flex flex-col gap-3 z-50">
       {/* Up */}
       <button
         onClick={scrollUp}
-        className="w-12 h-12 rounded-full bg-green-500 text-white flex items-center justify-center shadow-lg hover:bg-green-600 transition"
+        className="w-10 h-10 rounded-full bg-green-500 text-white flex items-center justify-center shadow-lg hover:bg-green-600 transition"
       >
         <FaArrowUp />
       </button>
@@ -43,7 +43,7 @@ const scrollDown = () => {
       {/* Down */}
       <button
         onClick={scrollDown}
-        className="w-12 h-12 rounded-full bg-green-500 text-white flex items-center justify-center shadow-lg hover:bg-green-600 transition"
+        className="w-10 h-10 rounded-full bg-green-500 text-white flex items-center justify-center shadow-lg hover:bg-green-600 transition"
       >
         <FaArrowDown />
       </button>

@@ -21,19 +21,18 @@ md:mt-5 md:p-14  p-5'>
         2000,
         "Frontend Developer",
         2000,
-        "FullStack Web Developer",
-        2000,
+     
     ]}
     // wrapper='span'
     speed={50}
     repeat={Infinity}
-    className='text-3xl md:text-5xl 2xl:text-7xl text-green-500 font-semibold'
+    className='text-[26px] md:text-5xl 2xl:text-7xl text-green-500 font-semibold'
     >
 
     </TypeAnimation>
     <br />
     <a href="tel:+917073830058">
-      <button className='bg-transparent hover:bg-blue-600 border-1 border-gray-500  px-7 mt-3 py-1 rounded-[50px]'>Contact Me</button>
+      <button className='bg-transparent hover:bg-green-400 hover:text-white border-1 border-gray-500  px-7 mt-3  sm:py-1 rounded-[50px]'>Contact Me</button>
     </a>
     </div>  
 </div>
